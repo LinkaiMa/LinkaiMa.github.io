@@ -9,6 +9,7 @@ authors:
   - "Brian Bullins"
 venue: "International Conference on Learning Representations (ICLR)"
 year: 2027
+to_appear: true
 category: conferences
 paperurl: "https://arxiv.org/pdf/2610.02705"
 arxiv: "https://arxiv.org/abs/2610.02705"
