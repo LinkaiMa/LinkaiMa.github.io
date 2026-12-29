@@ -15,7 +15,7 @@ My current research sits at the intersection of **numerical linear algebra**, **
 - [**A Note on the Stability of the Sherman-Morrison-Woodbury**]({{ "/files/SMW_paper.pdf" | relative_url }}) How does matrix inversion errors propagate through SMW.
 - [**Stochastic Rounding Increases Small Singular Values**](https://arxiv.org/abs/2606.00312) Beyond extreme aspect ratios: stochastic rounding lifts entire clusters at the tail of the singular value spectrum.
 - [**The Advantages of Fresh Sketching for Ridge Regression**](https://arxiv.org/abs/2609.38565) Why drawing a fresh sketch at every iteration provably helps randomized iterative ridge regression solvers, and the residual-dependent sampling rules that follow.
-- [**MuonIO: Principled Norm-Aware Descent for Embedding Tables and Language Model Heads**](https://arxiv.org/abs/2610.02705) Extending Muon's principled update to the embedding table and LM head with a single normalized-vector rule, cutting optimizer memory and FLOPs. Accepted to **ICLR 2027**.
+- [**MuonIO: Principled Norm-Aware Descent for Embedding Tables and Language Model Heads**](https://arxiv.org/abs/2610.02705) Extending Muon's principled update to the embedding table and LM head with a single normalized-vector rule, cutting optimizer memory and FLOPs.
 
 
 ### Teaching 
